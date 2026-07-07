@@ -26,3 +26,4 @@ while i <= (len(s) - length) :
     i += 1
 
 print(output)
+ 

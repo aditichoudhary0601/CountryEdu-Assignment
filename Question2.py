@@ -22,3 +22,5 @@ def letterCombinations(digits):
         combinations = new_combinations
         
     return combinations, len(combinations)
+ 
+
